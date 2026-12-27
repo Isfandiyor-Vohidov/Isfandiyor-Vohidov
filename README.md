@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://courageous-parfait-463e60.netlify.app"><img src="img/banner.webp" width="100%" alt="Vohidov Isfandiyor. Ink drawing of a phone running Safario, a Profi Print box and the planet Mars"></a>
+  <a href="https://courageous-parfait-463e60.netlify.app"><img src="img/banner.webp" width="100%" alt="Vohidov Isfandiyor. Websites and apps, built and launched. A phone running Safario, a Profi Print box and the planet Mars in sunset smoke"></a>
 </p>
 
 <p align="center">
-  <a href="https://courageous-parfait-463e60.netlify.app"><picture><source media="(prefers-color-scheme: light)" srcset="img/portfolio-light.webp"><img src="img/portfolio-dark.webp" height="44" alt="Portfolio"></picture></a>
+  <a href="https://courageous-parfait-463e60.netlify.app"><img src="img/portfolio.webp" height="44" alt="Portfolio"></a>
   &nbsp;
-  <a href="https://t.me/Vohidov_I"><picture><source media="(prefers-color-scheme: light)" srcset="img/telegram-light.webp"><img src="img/telegram-dark.webp" height="44" alt="Telegram"></picture></a>
+  <a href="https://t.me/Vohidov_I"><img src="img/telegram.webp" height="44" alt="Telegram"></a>
 </p>
 
 <h2 align="center">About me</h2>
