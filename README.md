@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="img/banner.webp" width="100%" alt="Vohidov Isfandiyor. Ink drawing of a phone running Safario, a Profi Print box and the planet Mars">
+  <a href="https://courageous-parfait-463e60.netlify.app"><img src="img/banner.webp" width="100%" alt="Vohidov Isfandiyor. Ink drawing of a phone running Safario, a Profi Print box and the planet Mars"></a>
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ I work in a pair with Claude Code: I set the task, check every screen and send i
 
 <h2 align="center">Projects</h2>
 
-<img align="right" width="30%" src="img/safario.webp" alt="">
+<a href="https://safario.uz"><img align="right" width="30%" src="img/safario.webp" alt="Open safario.uz"></a>
 
 ### Safario
 
@@ -28,7 +28,7 @@ A travel companion that works without internet. Every country gets its own app: 
 
 <br clear="both">
 
-<img align="left" width="30%" src="img/profi.webp" alt="">
+<a href="https://profiprint.uz"><img align="left" width="30%" src="img/profi.webp" alt="Open profiprint.uz"></a>
 
 ### Profi Print
 
@@ -40,7 +40,7 @@ Website of a print shop in Namangan that makes boxes, packaging and labels. It s
 
 <br clear="both">
 
-<img align="right" width="30%" src="img/sera.webp" alt="">
+<a href="https://isfandiyor-vohidov.github.io/S.E.R.A/"><img align="right" width="30%" src="img/sera.webp" alt="Open the S.E.R.A site"></a>
 
 ### S.E.R.A
 
